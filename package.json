@@ -1,0 +1,1 @@
+{"name": "roza-bella","private": false,"dependencies": {"electron": "^latest","vite": "^latest", "@fontsource/arabic-font": "^latest"},"scripts": {"dev": "vite","build": "vite build","start": "electron ."}}
